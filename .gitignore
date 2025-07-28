@@ -1,0 +1,6 @@
+data/*
+!data/intermediate/
+!data/intermediate/movies_merged.csv
+__pycache__/
+node_modules/
+.env
