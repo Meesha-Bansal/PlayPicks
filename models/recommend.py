@@ -3,8 +3,8 @@ import pickle
 from fuzzywuzzy import process
 
 # 📥 Load movie data and similarity matrix
-df = pd.read_csv("/Users/dhruvkapur/Documents/Dhruv/PlayPicks/data/intermediate/movies_merged.csv")
-with open("/Users/dhruvkapur/Documents/Dhruv/PlayPicks/data/intermediate/similarity_matrix.pkl", "rb") as f:
+df = pd.read_csv("data/intermediate/movies_merged.csv")
+with open("data/intermediate/similarity_matrix.pkl", "rb") as f:
     cosine_sim = pickle.load(f)
 
 # 🔎 Title to index mapping for similarity lookup
